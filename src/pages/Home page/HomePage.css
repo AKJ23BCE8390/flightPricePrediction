@@ -1,0 +1,72 @@
+.home-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1e3a8a;
+}
+
+.prediction-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  background: #f8fafc;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #cbd5f5;
+}
+
+.primary-btn {
+  grid-column: 1 / -1;
+  padding: 14px;
+  background: #1e40af;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background: #1e3a8a;
+}
+
+.result-card {
+  margin-top: 30px;
+  text-align: center;
+  background: #ecfdf5;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.result-card .price {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #16a34a;
+}
+
+.range {
+  margin-top: 10px;
+  color: #065f46;
+  font-weight: 600;
+}
